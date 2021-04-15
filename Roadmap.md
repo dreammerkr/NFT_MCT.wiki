@@ -26,7 +26,7 @@
       + [ ] make selling order(just use OceanEye?)
       + [ ] buy nfts
     + Backend
-      + [ ] Rand
+      + [ ] Rand - Use Chainlink VRF(ETH) / GLOW DRB Fetch.ai (BNB)
       + [x] Ipfs storage
     
 ### reference link
